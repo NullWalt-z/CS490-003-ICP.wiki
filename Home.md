@@ -45,3 +45,7 @@ I used a very simple input file
 at the end the results were
 even => 15
 odd => 15
+
+# ICP 7 - 
+
+I was unable to get Solr working, centOS wouldn't load, so I could not work with Solr as I did not have access to linux.
