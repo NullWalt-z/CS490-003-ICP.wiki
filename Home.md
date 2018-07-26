@@ -30,3 +30,18 @@ Results-
 * 'Walter', 500, 1
 7.Write a query that displays enames with first letter capitalized and all other letters in lowercase and length of enames whose enames start with J, A or N.
 This one I was unable to get working.  Cassandra does not have built  in length funciton, so first it is necessary to create that.  Then you can run the select query.
+
+# ICP 2 - 
+The point of this ICP was to modify the wordCount function to instead count odds and evens
+This was fairly simply, and involved using %2 on each value and then mapping these to either an odd or even key, then reducing all the odd/even keys together to get the final result
+
+### input
+I used a very simple input file 
+1 2 3 4 5 6 7 8 9 10 
+11 12 13 14 15 16 17 18 19 20 
+21 22 23 24 25 26 27 28 29 30
+
+### output
+at the end the results were
+even => 15
+odd => 15
